@@ -38,4 +38,4 @@ Design a holiday marketing campaign for Airbnb aimed at people who want a non-tr
 **Limits:** The revenue lift is a modeled assumption, not a measured result, and ROMI is calculated on incremental revenue rather than profit.
 
 ### Presentation
-- View the full deck: [Your Getaway, Your Way](airbnb_presentation_ebsa_case)
+- View the full deck: [Your Getaway, Your Way](airbnb_presentation_ebsa_case.pdf)
